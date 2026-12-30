@@ -1,0 +1,42 @@
+/* CSS RESET */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* MY CSS */
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+header .container,
+footer .container {
+  display: flex;
+}
+
+main .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
