@@ -71,11 +71,6 @@ header .container {
   text-shadow: 0 2px 8px rgb(0 0 0 / 0.45);
 }
 
-main .cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-}
-
 .about-card h2 {
   font-family: "Playfair Display", serif;
   font-size: 2.5rem;
@@ -116,4 +111,93 @@ header::before {
   z-index: -1;
   background: var(--teal);
   clip-path: polygon(0 0, 100% 0, 100% 45%, 0 82%);
+}
+
+/* MAIN */
+main {
+  padding-block: 4rem 5rem;
+}
+
+main h2 {
+  margin-bottom: 1.5rem;
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+main .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.card {
+  background-color: #fff;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.15);
+}
+
+.screenshot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 1rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.75rem;
+  color: #fff;
+  text-align: center;
+}
+
+.shot-1 {
+  background-color: #9e1c1c;
+}
+.shot-2 {
+  background-color: #7c75ca;
+}
+.shot-3 {
+  background-color: #5e8f4d;
+}
+.shot-4 {
+  background-color: #c363b4;
+}
+.shot-5 {
+  background-color: #d88f39;
+}
+.shot-6 {
+  background-color: #4ba2d2;
+}
+
+.card-body {
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-head h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.card-links {
+  display: flex;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.card-links a {
+  color: #111;
+  text-decoration: none;
+}
+
+.card-body p {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
 }
