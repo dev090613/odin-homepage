@@ -322,4 +322,67 @@ footer .social-links {
   main h2 {
     text-align: center;
   }
+
+  header {
+    padding-top: 2.5rem;
+  }
+
+  header .container {
+    display: block;
+  }
+
+  header .profile {
+    position: relative;
+    float: none;
+    width: 86%;
+    margin-inline: auto;
+  }
+
+  header .profile-name {
+    top: auto;
+    right: 1rem;
+    bottom: 1rem;
+    left: 1rem;
+    font-size: clamp(2.25rem, 11vw, 2.75rem);
+    white-space: normal;
+  }
+
+  header .about-card {
+    margin-top: 1rem;
+    padding: 1.5rem 0.5rem 0;
+    box-shadow: none;
+  }
+
+  header .social-links {
+    justify-content: center;
+  }
+  footer {
+    padding-bottom: 0;
+  }
+
+  footer .container {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .contact-info {
+    flex: none;
+  }
+
+  .contact-info h2 {
+    text-align: center;
+  }
+
+  .contact-info p img {
+    display: none;
+  }
+
+  footer .social-links {
+    justify-content: center;
+  }
+
+  .contact-photo {
+    aspect-ratio: 4 / 3;
+    margin-inline: -1.5rem;
+  }
 }
