@@ -93,6 +93,11 @@ header .container {
   list-style: none;
 }
 
+.social-links img {
+  width: 1.75rem;
+  height: auto;
+}
+
 .social-links a {
   color: #111;
   text-decoration: none;
@@ -253,4 +258,9 @@ footer .container {
 footer .social-links {
   justify-content: flex-start;
   margin-top: 2rem;
+}
+
+.card-links img {
+  width: 1.375rem;
+  height: auto;
 }
