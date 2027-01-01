@@ -356,6 +356,11 @@ footer .social-links {
   header .social-links {
     justify-content: center;
   }
+
+  header::before {
+    clip-path: polygon(0 0, 100% 0, 100% 12%, 0 34%);
+  }
+
   footer {
     padding-bottom: 0;
   }
